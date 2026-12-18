@@ -1,0 +1,4 @@
+{"_id": "categorie-relation-serieuse", "_type": "categorie", "nom": "Relation sérieuse", "slug": {"_type": "slug", "current": "relation-serieuse"}, "emoji": "💍", "description": "Pour une relation durable, avec des projets communs."}
+{"_id": "categorie-aventure", "_type": "categorie", "nom": "Aventure", "slug": {"_type": "slug", "current": "aventure"}, "emoji": "🔥", "description": "Pour des rencontres spontanées, sans prise de tête."}
+{"_id": "categorie-amitie", "_type": "categorie", "nom": "Amitié", "slug": {"_type": "slug", "current": "amitie"}, "emoji": "🤝", "description": "Pour élargir son cercle et rencontrer de nouvelles personnes."}
+{"_id": "categorie-decontractee", "_type": "categorie", "nom": "Rencontre décontractée", "slug": {"_type": "slug", "current": "decontractee"}, "emoji": "🍷", "description": "Pour un verre, un café ou une sortie sans pression."}
